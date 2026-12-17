@@ -54,6 +54,13 @@ export const ROUTES: Routes = [
       ),
   },
   {
+    path: 'scheduler-bench',
+    loadComponent: () =>
+      import('../features/scheduler-bench/scheduler-bench.component').then(
+        (m) => m.SchedulerBenchComponent,
+      ),
+  },
+  {
     path: 'performance',
     loadChildren: () =>
       import('../features/performance/performance-shell.module').then(

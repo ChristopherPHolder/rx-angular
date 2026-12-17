@@ -1,0 +1,4 @@
+{
+  "extends": "./tsconfig.app.json",
+  "exclude": ["jest.config.ts", "src/test-setup.ts", "src/**/*.spec.ts"]
+}
